@@ -2,6 +2,7 @@
 
 - Breaking: Flutter >= 3.44 and Dart >= 3.12 required
 - Android!: Migrate to built-in Kotlin
+- Android: Update com.android.tools.build:gradle to 8.13.1 and use AGP 9 in the example app
 
 Thanks @ubxty for your contribution.
 

@@ -9,3 +9,6 @@ pubspec.lock
 .swiftpm/
 
 build/
+
+.idea
+native_exif.iml

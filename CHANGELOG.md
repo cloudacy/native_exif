@@ -1,7 +1,9 @@
-## [0.9.0] - 2026-06-08
+## [0.9.0]
 
-- Migrates to built-in Kotlin
-- Updates minimum supported SDK version to Flutter 3.44/Dart 3.12
+- Breaking: Flutter >= 3.44 and Dart >= 3.12 required
+- Android!: Migrate to built-in Kotlin
+
+Thanks @ubxty for your contribution.
 
 ## [0.8.0] - 2026-05-08
 

@@ -1,3 +1,10 @@
+## [0.9.0]
+
+- Breaking: Flutter >= 3.44 and Dart >= 3.12 required
+- Android!: Migrate to built-in Kotlin
+
+Thanks @ubxty for your contribution.
+
 ## [0.8.0] - 2026-05-08
 
 - iOS!: SwiftPM support
